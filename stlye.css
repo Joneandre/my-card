@@ -1,0 +1,49 @@
+/* google fonts and feather icons */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+h1 {
+    color: rgb(14, 43, 234); font-size: 30px;
+    font-weight: 600;
+}
+p {
+    margin: auto;
+    width: 700px;
+}
+.profile {
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* universal selector */
+* {
+    color: rgb(0, 0, 0); font-size: medium; font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: rgb(200, 223, 244);
+    text-align: center;
+}
+.btn {
+    display: block;
+   text-decoration: none;
+   padding: 10px;
+   background: rgb(1, 30, 37);
+   margin: 10px;
+   box-shadow: 5px 10px #888888;
+   width: 400px;
+   margin-left: 450px;
+   color: white;
+}
+.btn:hover {
+    background: rgb(80, 106, 237);
+    color: black;
+    transition: 0.5s;
+}
+body {
+    padding: 30px;
+}
+
+.social-icon{
+    margin: 10px;
+    cursor: pointer;
+    color: #ce1515;
+}
